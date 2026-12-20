@@ -90,11 +90,8 @@ The next step is to check a sample of grouped and isolated crossings in person. 
 
 **French University in Armenia (UFAR) · Project S3 · 2026–2027**  
 Topic 13 — Accessible Crowdsourced Accessibility Infrastructure Map  
-Student — Meri Hovsepyan  
+Students — Meri Hovsepyan and Astghik Karapetyan
 Academic mentor — Varazdat Avetisyan
-
-ChatGPT and Codex assisted with prototype development, notebook preparation, testing and documentation.
 
 Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), distributed by [Geofabrik](https://download.geofabrik.de/asia/armenia.html). The snapshot covers the Yerevan area on 18 December 2026. Derived geographic data are available under [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/).
 
-[Leaflet license](app/Leaflet-LICENSE) · [Lucide license](app/Lucide-LICENSE)
