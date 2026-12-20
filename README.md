@@ -2,6 +2,9 @@
 
 **A community map for reporting accessibility barriers and planning field visits in Yerevan.**
 
+[![Live Demo](https://img.shields.io/badge/Open_Live_Demo-17745D?style=for-the-badge)](https://mhovsepyan001-lang.github.io/CitySignal-ProjectS3/app/)
+[![Google Colab](https://img.shields.io/badge/Open_in_Colab-B54B21?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/mhovsepyan001-lang/CitySignal-ProjectS3/blob/main/notebooks/CitySignal-Final.ipynb)
+
 A resident reports a missing curb ramp. Two others flag a damaged sidewalk and a blocked crossing nearby. Could a municipal team check all three on one visit? CitySignal plots the reports, groups nearby open cases and shows what changes as reviewers resolve them.
 
 [Try the demo](#try-the-demo) · [Explore the analysis](#explore-the-analysis) · [View the notebook](notebooks/CitySignal-Final.ipynb) · [Find the source code](#repository-guide)
