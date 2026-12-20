@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CitySignal • Yerevan</title>
+<link rel="stylesheet" href="leaflet.css"><link rel="stylesheet" href="style.css">
+<header><div class="brand"><i data-i="map-pin"></i>CitySignal <span>Yerevan</span></div>
+<nav><button id="citizen" aria-pressed="true"><i data-i="users"></i>Citizen</button><button id="city" aria-pressed="false"><i data-i="landmark"></i>Municipality</button></nav>
+<div class="actions"><button id="files" aria-label="Manage local files" title="Manage local files"><i data-i="folder-open"></i></button><button id="help" aria-label="How it works" title="How it works"><i data-i="circle-question-mark"></i></button><button id="add" class="primary"><i data-i="plus"></i>Report a barrier</button></div></header>
+<main><aside>
+<div class="top"><div class="line"><h1 id="heading">Barrier reports</h1><button id="examples"></button></div>
+<p id="intro"></p><div id="stats"></div>
+<div class="line"><select id="filter" aria-label="Filter category"><option value="">All categories</option></select><select id="progress" aria-label="Filter status"><option value="">All statuses</option></select></div>
+<div class="line"><small id="mode"></small><p id="msg" role="status"></p></div></div><div id="list"></div>
+<div id="notice"></div></aside>
+<section aria-label="Yerevan map"><div id="map"></div>
+<div id="searchBox"><i data-i="search"></i><input id="search" type="search" placeholder="Find a street or landmark" aria-label="Search Yerevan streets and landmarks" autocomplete="off"><div id="results" hidden></div></div>
+<button id="reset" aria-label="Recenter map" title="Recenter map"><i data-i="locate-fixed"></i></button>
+<div id="legend"></div><div id="pick" role="status" hidden><b>1 · Choose the location</b><div id="hint"></div><button id="center">Use map center</button> <button id="cancel">Cancel</button></div></section></main>
+<dialog id="guide"><button class="close" aria-label="Close">×</button><small>CITYSIGNAL YEREVAN</small><h2>How it works</h2>
+<h3>1 · Choose a location</h3><p>Search for a street, then click the exact point on the map. With a keyboard, pan using the arrow keys and select Report a barrier → Use map center.</p>
+<h3>2 · Describe the barrier</h3><p>Select the issue, add a description and optionally attach a photo. New reports go into your local collection.</p>
+<h3>3 · Follow the response</h3><p>Open a pin or report card to see its history. Municipality mode simulates a reviewer. Dashed circles show clusters of open cases. The simulation never contacts city services.</p></dialog>
+<dialog id="manage"><button class="close" aria-label="Close">×</button><small>LOCAL STORAGE</small><h2>Report files</h2><p>Only local reports are exported. Files include pictures, locations and notes. Share only with consent. Import adds new IDs and skips existing ones.</p><button id="save"><i data-i="download"></i>Export JSON</button> <button id="load"><i data-i="upload"></i>Import JSON</button><input id="file" hidden type="file" accept=".json"></dialog>
+<dialog id="detail" aria-labelledby="title"><button class="close" aria-label="Close">×</button><small id="id"></small><h2 id="title"></h2><div id="info"></div>
+<form id="review"><label>Update case status<select id="status"></select></label><label>Review note<input id="response" maxlength="160" placeholder="Explain your decision" required pattern=".*\S.*"></label><button class="primary">Save update</button></form>
+<button id="remove">Delete local report</button></dialog>
+<dialog id="create" aria-labelledby="newtitle"><button class="close" aria-label="Close">×</button><small>2 · LOCAL REPORT</small><h2 id="newtitle">Report a barrier</h2>
+<form id="report"><label>Location or nearby landmark<input id="place" maxlength="85" required pattern=".*\S.*" placeholder="Street, crossing or building"></label>
+<details><summary id="coordinates">Coordinates</summary><div class="line"><label>Latitude<input id="lat" type="number" min="40.065" max="40.31" step="any" required></label><label>Longitude<input id="lng" type="number" min="44.35" max="44.68" step="any" required></label></div></details>
+<label>Barrier type<select id="category" required><option value="">Choose a category</option></select></label>
+<label>What is blocked?<textarea id="note" rows="2" maxlength="400" required placeholder="Describe the problem and who it affects"></textarea></label>
+<label>Optional photo · JPG, PNG or WebP<input type="file" id="photo" accept="image/jpeg,image/png,image/webp"></label>
+<p>On a phone you can use your camera or choose a file. Keep faces, plates and personal details out of the report.</p><img id="preview" hidden alt="Selected photo"><p id="error" role="alert"></p>
+<button id="submit" class="primary">Save report locally</button></form></dialog>
+<script src="leaflet.js"></script><script src="streets.js"></script><script src="render.js"></script><script src="icons.js"></script><script src="app.js"></script></html>
