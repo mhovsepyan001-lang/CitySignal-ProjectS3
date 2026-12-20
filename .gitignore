@@ -1,0 +1,10 @@
+CitySignal-reports*.json
+*.db
+*.sqlite*
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+CitySignal-Visual.html
+Yerevan-map.png
