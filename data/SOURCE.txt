@@ -1,0 +1,8 @@
+CitySignal | Yerevan-area map nodes
+© OpenStreetMap contributors, ODbL 1.0, distributed by Geofabrik.
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+https://download.geofabrik.de/asia/armenia/armenia-261218.osm.pbf
+18 Dec 2026 21:21 UTC. Bbox 40.10–40.26 N, 44.40–44.63 E.
+Nodes only. DBSCAN uses 250 m and 3 points. Cluster -1 means outside.
+Map records are unverified. No citizen data included.
